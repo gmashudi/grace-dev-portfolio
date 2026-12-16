@@ -260,6 +260,7 @@ Its purpose is to answer:
 Name
 Headline (one sentence: early in the journey)
 Supporting paragraph
+Portrait
 Status (learning, not a hire-me pitch)
 Primary CTA → Contact
 Secondary CTA → Featured work

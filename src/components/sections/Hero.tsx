@@ -4,7 +4,7 @@ import { Chip } from "../ui/Chip";
 export function Hero() {
   return (
     <section id="hero" className="section-block">
-      <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(16rem,0.7fr)] lg:items-end">
+      <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(16rem,0.7fr)] lg:items-start">
         <div>
           <h1 className="text-3xl font-medium tracking-tight text-ink sm:text-5xl">
             {hero.name}
@@ -28,16 +28,23 @@ export function Hero() {
             </a>
           </div>
         </div>
-        <ul
-          aria-label="Working with"
-          className="flex flex-wrap gap-2 lg:justify-end"
-        >
-          {hero.chips.map((chip) => (
-            <li key={chip}>
-              <Chip>{chip}</Chip>
-            </li>
-          ))}
-        </ul>
+        <div className="order-first flex flex-col items-start gap-6 lg:order-none lg:items-end">
+          <img
+            src={hero.portraitSrc}
+            alt={hero.portraitAlt}
+            className="aspect-[3/4] w-full max-w-xs rounded-md border border-border object-cover object-[center_40%]"
+          />
+          <ul
+            aria-label="Working with"
+            className="flex flex-wrap gap-2 lg:justify-end"
+          >
+            {hero.chips.map((chip) => (
+              <li key={chip}>
+                <Chip>{chip}</Chip>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

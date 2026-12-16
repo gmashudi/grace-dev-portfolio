@@ -30,6 +30,8 @@ export type HeroContent = {
   name: string;
   headline: string;
   supporting: string;
+  portraitSrc: string;
+  portraitAlt: string;
   primaryCta: Cta;
   secondaryCta: Cta;
   chips: string[];
