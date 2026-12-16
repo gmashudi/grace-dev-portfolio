@@ -87,7 +87,7 @@ export function ProjectImage({
     <img
       src={imageSrc}
       alt={name}
-      className="aspect-video w-full rounded-md border border-border object-cover"
+      className="aspect-video w-full rounded-md border border-border bg-canvas object-contain"
       onError={() => setFailed(true)}
     />
   );
