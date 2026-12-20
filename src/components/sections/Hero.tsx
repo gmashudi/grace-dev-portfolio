@@ -32,7 +32,7 @@ export function Hero() {
           <img
             src={hero.portraitSrc}
             alt={hero.portraitAlt}
-            className="aspect-[3/4] w-full max-w-xs rounded-md border border-border object-cover object-[center_40%]"
+            className="aspect-square w-full max-w-xs rounded-full border border-border object-cover object-[center_30%]"
           />
           <ul
             aria-label="Working with"
